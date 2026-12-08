@@ -23,6 +23,7 @@ raw_label,agent_groups,note
 "CPE Enterobacter unspecified (NDM)",other,CPE
 "CPE Escherichia coli (NDM), CPE Escherichia coli (OXA-48), VRE",other,CPE + VRE
 "CPE Escherichia coli (OXA-48)",other,CPE
+"CPE Infection Enterobacter cloacae (NDM)",other,CPE
 "CPE Infection E.coli (NDM), VRE",other,CPE + VRE
 "CPE Infection Klebsiella pneumoniae (NDM), CPE Colonization E.coli (NDM)",other,CPE
 "CPE Other (KPC)",other,CPE
