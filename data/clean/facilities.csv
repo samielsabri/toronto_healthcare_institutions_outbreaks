@@ -8,16 +8,16 @@ facility_id,facility_name,facility_address,setting_group,n_outbreaks,n_setting_r
 250-college-st--hospital,Centre For Addiction And Mental Health,250 COLLEGE ST,Hospital,4,0,4,3,2017-12-10,2020-11-05,-79.3991144282257,43.658575367493,79,University
 47-austin-terr--hospital,Hillcrest Reactivation Centre,47 AUSTIN TERR,Hospital,19,0,12,2,2016-01-25,2026-10-23,-79.4159432484274,43.6781146350222,96,Casa Loma
 150-kilgour-rd--hospital,Holland Bloorview Kids Rehabilitation Hospital,150 KILGOUR RD,Hospital,19,0,15,2,2016-01-28,2025-12-10,-79.3739021230378,43.7184968700495,41,Bridle Path-Sunnybrook-York Mills
-1235-wilson-ave--hospital,Humber River Hospital - Wilson,1235 WILSON AVE,Hospital,27,0,22,2,2020-11-06,2026-11-03,-79.4892156206195,43.7242581886028,154,Oakdale-Beverley Heights
+1235-wilson-ave--hospital,Humber River Hospital - Wilson,1235 WILSON AVE,Hospital,28,0,23,2,2020-11-06,2026-12-04,-79.4892156206195,43.7242581886028,154,Oakdale-Beverley Heights
 38-major-st--hospital,Kensington Hospice,38 MAJOR ST,Hospital,1,0,1,1,2021-11-28,2021-11-28,-79.4037277517824,43.6591404087819,79,University
-555-finch-ave-w--hospital,North York General Hospital - Branson Site,555 FINCH AVE W,Hospital,7,0,6,3,2023-01-01,2026-01-01,-79.4473785309205,43.7716018263441,35,Westminster-Branson
-4001-leslie-st--hospital,North York General Hospital - General Site,4001 LESLIE ST,Hospital,82,0,41,4,2016-03-29,2026-10-28,-79.3624533320053,43.7696185530351,52,Bayview Village
+555-finch-ave-w--hospital,North York General Hospital - Branson Site,555 FINCH AVE W,Hospital,8,0,7,3,2023-01-01,2026-12-08,-79.4473785309205,43.7716018263441,35,Westminster-Branson
+4001-leslie-st--hospital,North York General Hospital - General Site,4001 LESLIE ST,Hospital,84,0,42,4,2016-03-29,2026-12-04,-79.3624533320053,43.7696185530351,52,Bayview Village
 1035-eglinton-ave-w--hospital,Pine Villa Seniors Transitional Care,1035 EGLINTON AVE W,Hospital,11,1,7,2,2020-01-06,2026-11-30,-79.4322708134267,43.6992873254681,106,Humewood-Cedarvale
 200-church-st--hospital,Rcc - Church Site - St. Joseph's Health Centre,200 CHURCH ST,Hospital,62,0,49,3,2019-08-14,2026-10-22,-79.3770105195848,43.655477880842,168,Downtown Yonge East
 625-runnymede-rd--hospital,Runnymede Healthcare Centre,625 RUNNYMEDE RD,Hospital,62,0,19,2,2016-01-28,2026-11-27,-79.4811148967795,43.6646625919724,90,Junction Area
 650-church-st--hospital,Salvation Army Toronto Grace Health Centre,650 CHURCH ST,Hospital,15,0,11,2,2018-01-12,2026-03-25,-79.3832016614596,43.6703259825844,167,Church-Wellesley
-3030-birchmount-rd--hospital,Scarborough Health Network - Birchmount,3030 BIRCHMOUNT RD,Hospital,36,0,26,5,2017-01-03,2026-11-23,-79.3090539578538,43.8018913558206,148,East L'Amoreaux
-2867-ellesmere-rd--hospital,Scarborough Health Network - Centenary,2867 ELLESMERE RD,Hospital,36,0,28,5,2016-02-26,2026-11-23,-79.2049610137016,43.7800813724694,135,Morningside
+3030-birchmount-rd--hospital,Scarborough Health Network - Birchmount,3030 BIRCHMOUNT RD,Hospital,37,0,27,4,2017-01-03,2026-12-03,-79.3090539578538,43.8018913558206,148,East L'Amoreaux
+2867-ellesmere-rd--hospital,Scarborough Health Network - Centenary,2867 ELLESMERE RD,Hospital,37,0,29,5,2016-02-26,2026-12-05,-79.2049610137016,43.7800813724694,135,Morningside
 3050-lawrence-ave-e--hospital,Scarborough Health Network - General Hospital,3050 LAWRENCE AVE E,Hospital,81,0,38,14,2016-04-02,2026-11-19,-79.2475019116653,43.7561481372145,156,Bendale-Glen Andrew
 1029-mcnicoll-ave--hospital,Scarborough Health Network - Scarborough General,1029 MCNICOLL AVE,Hospital,1,0,1,1,2022-12-22,2022-12-22,-79.3348343752365,43.8037954534632,116,Steeles
 43-wellesley-st-e--hospital,Shsc - Holland Orthopaedic & Arthritic Centre,43 WELLESLEY ST E,Hospital,7,0,7,4,2017-01-19,2025-09-05,-79.3823608002787,43.6650421389631,167,Church-Wellesley
@@ -32,24 +32,23 @@ facility_id,facility_name,facility_address,setting_group,n_outbreaks,n_setting_r
 555-university-ave--hospital,The Hospital For Sick Children,555 UNIVERSITY AVE,Hospital,23,0,14,3,2016-02-01,2026-04-08,-79.3882443367206,43.6572389537758,170,Yonge-Bay Corridor
 650-dixon-rd--hospital,The Salvation Army,650 DIXON RD,Hospital,1,0,1,1,2022-03-05,2022-03-05,-79.5781677897396,43.6908976721485,1,West Humber-Clairville
 1020-mcnicoll-ave--hospital,The Salvation Army - Toronto Grace Health Centre - Specialized Care Centre,1020 MCNICOLL AVE,Hospital,8,0,6,1,2022-09-24,2026-02-14,-79.3360097735751,43.805763124703,116,Steeles
-140-sherway-dr--hospital,Trillium Health Partners - Mccall Centre For Continuing Care,140 SHERWAY DR,Hospital,61,0,25,2,2016-02-29,2026-11-30,-79.5621268703017,43.6100023476942,159,Etobicoke City Centre
+140-sherway-dr--hospital,Trillium Health Partners - Mccall Centre For Continuing Care,140 SHERWAY DR,Hospital,62,0,25,2,2016-02-29,2026-12-07,-79.5621268703017,43.6100023476942,159,Etobicoke City Centre
 150-sherway-dr--hospital,Trillium Health Partners - Queensway,150 SHERWAY DR,Hospital,8,0,8,4,2018-01-29,2025-12-18,-79.5628102244035,43.6092934901006,159,Etobicoke City Centre
 610-university-ave--hospital,Uhn - Princess Margaret Hospital,610 UNIVERSITY AVE,Hospital,18,0,15,3,2017-02-02,2026-10-26,-79.3904050478335,43.6581212336151,78,Kensington-Chinatown
 170-emmett-ave--hospital,Uhn - West Park Healthcare Centre,170 EMMETT AVE,Hospital,4,0,4,1,2025-01-21,2026-01-25,-79.5089579810603,43.6888907895762,115,Mount Dennis
 3276-st-clair-ave-e--hospital,Unity Health Toronto - Providence,3276 ST CLAIR AVE E,Hospital,89,0,44,7,2016-03-07,2026-09-09,-79.2851962354035,43.7139593948895,120,Clairlea-Birchmount
 30-the-queensway--hospital,Unity Health Toronto - St. Joseph's,30 THE QUEENSWAY,Hospital,150,0,48,3,2016-01-28,2026-11-04,-79.4502374816575,43.6395561831833,87,High Park-Swansea
-30-bond-st--hospital,Unity Health Toronto - St. Michael's,30 BOND ST,Hospital,56,0,46,3,2016-03-02,2024-10-09,-79.3776792804321,43.6536468859287,168,Downtown Yonge East
+30-bond-st--hospital,Unity Health Toronto - St. Michael's,30 BOND ST,Hospital,57,0,47,3,2016-03-02,2026-12-07,-79.3776792804321,43.6536468859287,168,Downtown Yonge East
 130-dunn-ave--hospital,University Health Network - Bickle Centre,130 DUNN AVE,Hospital,37,0,29,3,2016-02-03,2026-07-10,-79.4333101414867,43.6351993180537,85,South Parkdale
 520-sutherland-dr--hospital,University Health Network - Lyndhurst,520 SUTHERLAND DR,Hospital,5,0,5,2,2020-01-03,2023-11-17,-79.3697947972693,43.7192618991686,41,Bridle Path-Sunnybrook-York Mills
 200-elizabeth-st--hospital,University Health Network - Toronto General,200 ELIZABETH ST,Hospital,59,0,42,11,2016-02-23,2026-05-22,-79.3880553746039,43.659050065179,170,Yonge-Bay Corridor
-399-bathurst-st--hospital,University Health Network - Toronto Western,399 BATHURST ST,Hospital,79,0,38,4,2016-02-24,2026-11-24,-79.405688478991,43.6530947911825,78,Kensington-Chinatown
+399-bathurst-st--hospital,University Health Network - Toronto Western,399 BATHURST ST,Hospital,80,0,38,4,2016-02-24,2026-12-02,-79.405688478991,43.6530947911825,78,Kensington-Chinatown
 265-queens-dr--hospital,University Health Network - Transitional Care Program - Queens Estate,265 QUEENS DR,Hospital,3,0,2,1,2022-12-18,2023-10-23,-79.5043027690903,43.7071468737779,28,Rustic
 550-university-ave--hospital,University Health Network - University Centre,550 UNIVERSITY AVE,Hospital,16,0,13,5,2016-01-28,2026-06-25,-79.3899546234031,43.6566616191466,78,Kensington-Chinatown
 82-buttonwood-ave--hospital,West Park Healthcare Centre,82 BUTTONWOOD AVE,Hospital,98,0,33,3,2016-02-05,2026-10-29,-79.5093784552448,43.6898433904002,115,Mount Dennis
 101-humber-college-blvd--hospital,William Osler Health System,101 HUMBER COLLEGE BLVD,Hospital,77,0,52,5,2017-01-17,2026-11-24,-79.598696585788,43.7297834434975,1,West Humber-Clairville
 340-mccowan-rd--ltch,Age Care Trilogy,340 MCCOWAN RD,LTCH,53,0,43,5,2016-03-07,2026-11-24,-79.238427206367,43.7383136359833,138,Eglinton East
 705-707-ellesmere-rd--ltch,Alexis Lodge Retirement Home,705-707 ELLESMERE RD,LTCH,1,0,1,1,2021-01-11,2021-01-11,-79.2887897976653,43.7635840047755,126,Dorset Park
-92-island-rd--ltch,Altamont Care Community,92 ISLAND RD,LTCH,42,0,20,2,2016-01-11,2026-09-03,-79.1400297279744,43.7988512141561,143,West Rouge
 3560-bathurst-st--ltch,Baycrest Apotex Centre - Jewish Home For The Aged,3560 BATHURST ST,LTCH,117,0,72,1,2016-11-28,2026-11-29,-79.4341433053897,43.7300556063562,32,Englemount-Lawrence
 221-milner-ave--ltch,Bayshore,221 MILNER AVE,LTCH,3,0,3,1,2022-06-24,2024-01-12,-79.2401276987724,43.7883389094795,128,Agincourt South-Malvern West
 55-belmont-st--ltch,Belmont House,55 BELMONT ST,LTCH,64,0,31,2,2016-02-04,2026-04-15,-79.3909635734646,43.6746709835347,95,Annex
@@ -57,7 +56,7 @@ facility_id,facility_name,facility_address,setting_group,n_outbreaks,n_setting_r
 1-overland-dr--ltch,Better Living At Thompson House,1 OVERLAND DR,LTCH,44,0,13,2,2016-04-17,2026-11-29,-79.346919033059,43.732441981254,42,Banbury-Don Mills
 300-silver-star-blvd--ltch,Carefirst Transitional Care Centre,300 SILVER STAR BLVD,LTCH,2,0,2,1,2022-07-05,2022-07-28,-79.2955649415402,43.8123787918746,130,Milliken
 306-finch-ave-e--ltch,Carefree Lodge,306 FINCH AVE E,LTCH,46,0,17,4,2016-03-18,2026-07-27,-79.3940326440731,43.785013159398,50,Newtonbrook East
-351-christie-st--ltch,Castleview Wychwood Towers,351 CHRISTIE ST,LTCH,79,0,43,1,2016-02-01,2026-09-24,-79.4211697542671,43.6733808286229,94,Wychwood
+351-christie-st--ltch,Castleview Wychwood Towers,351 CHRISTIE ST,LTCH,80,0,43,1,2016-02-01,2026-12-07,-79.4211697542671,43.6733808286229,94,Wychwood
 520-markham-rd--ltch,Cedarbrook Lodge Retirement Residence,520 MARKHAM RD,LTCH,4,0,4,2,2022-03-10,2026-02-09,-79.2249147113661,43.754867803652,141,Golfdale-Cedarbrae-Woburn
 429-walmer-rd--ltch,Cedarvale Terrace,429 WALMER RD,LTCH,27,0,13,3,2016-09-19,2024-01-12,-79.412374147243,43.6854463851801,101,Forest Hill South
 1925-steeles-ave-e--ltch,Chartwell Gibson Long Term Care Residence,1925 STEELES AVE E,LTCH,64,0,34,4,2016-03-14,2026-10-30,-79.3738873405469,43.8076555703043,49,Bayview Woods-Steeles
@@ -77,11 +76,12 @@ facility_id,facility_name,facility_address,setting_group,n_outbreaks,n_setting_r
 550-cummer-ave--ltch,Extendicare Bayview,550 CUMMER AVE,LTCH,40,0,20,2,2016-02-02,2026-10-01,-79.3909214142819,43.7936640103335,49,Bayview Woods-Steeles
 60-guildwood-pkwy--ltch,Extendicare Guildwood,60 GUILDWOOD PKWY,LTCH,37,0,15,5,2017-01-28,2026-08-04,-79.2031493645053,43.7469080281275,140,Guildwood
 551-conlins-rd--ltch,Extendicare Rouge Valley,551 CONLINS RD,LTCH,47,0,35,2,2016-03-09,2026-11-29,-79.1889757053881,43.8037303285047,143,West Rouge
-3830-lawrence-ave-e--ltch,Extendicare Scarborough,3830 LAWRENCE AVE E,LTCH,41,0,12,3,2016-03-29,2026-08-13,-79.2105886656586,43.7635817214633,141,Golfdale-Cedarbrae-Woburn
+3830-lawrence-ave-e--ltch,Extendicare Scarborough,3830 LAWRENCE AVE E,LTCH,42,0,12,3,2016-03-29,2026-12-05,-79.2105886656586,43.7635817214633,141,Golfdale-Cedarbrae-Woburn
 14-cross-st--ltch,Fairview Nursing Home,14 CROSS ST,LTCH,32,0,12,2,2016-01-03,2026-08-12,-79.4284352010634,43.6480203859031,84,Little Portugal
 1000-ellesmere-rd--ltch,Fieldstone Commons Care Community,1000 ELLESMERE RD,LTCH,49,0,25,2,2017-01-14,2026-05-07,-79.2778454677259,43.7670786390231,126,Dorset Park
 439-sherbourne-st--ltch,Fudger House,439 SHERBOURNE ST,LTCH,54,0,34,1,2016-02-17,2026-11-17,-79.3736914853626,43.6662710314256,71,Cabbagetown-South St.James Town
 1-sand-beach-rd--ltch,Garden Court Nursing Home,1 SAND BEACH RD,LTCH,2,0,2,1,2020-05-27,2021-12-29,-79.4969009721464,43.6019346949507,160,Mimico-Queensway
+92-island-rd--ltch,Glen Rouge Community,92 ISLAND RD,LTCH,44,0,20,2,2016-01-11,2026-12-08,-79.1400297279744,43.7988512141561,143,West Rouge
 1800-o-connor-dr--ltch,Harmony Hills Care Community,1800 O CONNOR DR,LTCH,88,0,56,3,2016-09-29,2026-11-11,-79.3047709203132,43.7203704968727,43,Victoria Village
 1-northwestern-ave--ltch,Harold And Grace Baker Centre,1 NORTHWESTERN AVE,LTCH,45,0,23,1,2017-01-18,2026-11-30,-79.4699231960423,43.6978509866004,112,Beechborough-Greenbrook
 2045-finch-ave-w--ltch,Hawthorne Place Care Centre,2045 FINCH AVE W,LTCH,39,0,24,4,2016-02-05,2026-01-03,-79.5214208659012,43.756067890448,25,Glenfield-Jane Heights
@@ -94,8 +94,8 @@ facility_id,facility_name,facility_address,setting_group,n_outbreaks,n_setting_r
 767-royal-york-rd--ltch,Ivan Franko Home,767 ROYAL YORK RD,LTCH,25,0,17,1,2017-03-14,2026-11-08,-79.5067273625209,43.6377418043243,16,Stonegate-Queensway
 1400-kennedy-rd--ltch,Kennedy Lodge,1400 KENNEDY RD,LTCH,47,0,35,2,2016-03-04,2026-09-09,-79.2806330260974,43.7626707459236,126,Dorset Park
 2233-kipling-ave--ltch,Kipling Acres,2233 KIPLING AVE,LTCH,56,0,51,2,2016-12-02,2026-10-07,-79.5716124040195,43.7250347195711,4,Rexdale-Kipling
-5-resurrection-rd--ltch,Labdara Lithuanian Nursing Home,5 RESURRECTION RD,LTCH,39,0,11,8,2016-05-19,2026-11-02,-79.5309435166034,43.6438692189194,159,Etobicoke City Centre
-3197-lakeshore-blvd-w--ltch,Lakeshore Lodge,3197 LAKESHORE BLVD W,LTCH,32,0,19,3,2016-01-13,2026-03-23,-79.5185574424511,43.5973456821482,18,New Toronto
+5-resurrection-rd--ltch,Labdara Lithuanian Nursing Home,5 RESURRECTION RD,LTCH,40,0,11,8,2016-05-19,2026-12-07,-79.5309435166034,43.6438692189194,159,Etobicoke City Centre
+3197-lakeshore-blvd-w--ltch,Lakeshore Lodge,3197 LAKESHORE BLVD W,LTCH,34,0,20,3,2016-01-13,2026-12-05,-79.5185574424511,43.5973456821482,18,New Toronto
 150-dunn-ave--ltch,Lakeside Long Term Care Centre,150 DUNN AVE,LTCH,41,0,20,3,2017-03-07,2026-02-12,-79.4335770612012,43.6365923115963,85,South Parkdale
 33-hahn-pl--ltch,Les Centres D'accueil Heritage,33 HAHN PL,LTCH,1,0,1,1,2022-01-14,2022-01-14,-79.3626970037207,43.6494025106859,166,St Lawrence-East Bayfront-The Islands
 77-main-st--ltch,Main Street Terrace,77 MAIN ST,LTCH,26,0,6,2,2016-02-24,2026-08-27,-79.298787353347,43.6815886425324,62,East End-Danforth
@@ -122,10 +122,10 @@ facility_id,facility_name,facility_address,setting_group,n_outbreaks,n_setting_r
 2701-st-clair-ave-e--ltch,St. Clair O'connor Community Nursing Home,2701 ST CLAIR AVE E,LTCH,22,0,8,8,2016-02-22,2026-04-11,-79.3118535366198,43.7054402645903,54,O'Connor-Parkview
 225-st-george-st--ltch,St. George Care Community,225 ST GEORGE ST,LTCH,43,0,11,4,2016-03-11,2026-10-06,-79.4014588747892,43.6725291153022,95,Annex
 2075-bayview-ave--ltch,Sunnybrook Health Sciences Centre - Sunnybrook Veterans Centre,2075 BAYVIEW AVE,LTCH,139,0,48,8,2016-01-11,2026-11-05,-79.377875369794907,43.721937654413,41,Bridle Path-Sunnybrook-York Mills
-795-eglinton-ave-e--ltch,Suomi - Koti Toronto Nursing Home,795 EGLINTON AVE E,LTCH,20,0,6,2,2016-05-04,2026-11-16,-79.3661848151,43.7130026580059,56,Leaside-Bennington
+795-eglinton-ave-e--ltch,Suomi - Koti Toronto Nursing Home,795 EGLINTON AVE E,LTCH,21,0,6,2,2016-05-04,2026-12-04,-79.3661848151,43.7130026580059,56,Leaside-Bennington
 1020-mcnicoll-ave--ltch,Tendercare Living Centre,1020 MCNICOLL AVE,LTCH,50,0,22,3,2016-03-14,2026-05-19,-79.3360097735751,43.805763124703,116,Steeles
 1195-queen-st-e--ltch,The Heritage Nursing Home,1195 QUEEN ST E,LTCH,48,0,14,2,2016-01-04,2025-08-14,-79.331213737111,43.6628200083284,70,South Riverdale
-25-brunswick-ave--ltch,The Kensington Gardens,25 BRUNSWICK AVE,LTCH,65,0,61,5,2017-01-04,2026-11-25,-79.403942729053,43.6580890701948,79,University
+25-brunswick-ave--ltch,The Kensington Gardens,25 BRUNSWICK AVE,LTCH,66,0,62,5,2017-01-04,2026-12-04,-79.403942729053,43.6580890701948,79,University
 45-brunswick-ave--ltch,The Kensington Gardens (North Building),45 BRUNSWICK AVE,LTCH,45,0,40,2,2016-03-04,2026-04-20,-79.4043053744797,43.6587838823517,79,University
 921-millwood-rd--ltch,The Millwood,921 MILLWOOD RD,LTCH,2,0,1,1,2021-12-22,2023-11-02,-79.3636190339423,43.7029233978324,56,Leaside-Bennington
 33-christie-st--ltch,The O'neill Centre,33 CHRISTIE ST,LTCH,45,0,17,2,2016-01-19,2026-01-12,-79.4185979090029,43.6647779570063,95,Annex
@@ -167,7 +167,7 @@ facility_id,facility_name,facility_address,setting_group,n_outbreaks,n_setting_r
 300-silver-star-blvd--retirement-home,Carefirst Transitional Care Centre,300 SILVER STAR BLVD,Retirement home,3,0,1,1,2018-01-05,2024-08-26,-79.2955649415402,43.8123787918746,130,Milliken
 520-markham-rd--retirement-home,Cedarbrook Lodge Retirement Residence,520 MARKHAM RD,Retirement home,34,0,22,2,2016-04-23,2026-10-04,-79.2249147113661,43.754867803652,141,Golfdale-Cedarbrae-Woburn
 2601-bayview-ave--retirement-home,Cedarhurst Dementia Care Home,2601 BAYVIEW AVE,Retirement home,10,0,9,2,2016-07-25,2025-12-19,-79.3839724532237,43.7514557611381,40,St.Andrew-Windfields
-25-centennial-park-rd--retirement-home,Centennial Park Place,25 CENTENNIAL PARK RD,Retirement home,15,0,3,1,2016-12-19,2026-08-13,-79.5820535063341,43.6532568470092,11,Eringate-Centennial-West Deane
+25-centennial-park-rd--retirement-home,Centennial Park Place,25 CENTENNIAL PARK RD,Retirement home,16,1,3,1,2016-12-19,2026-12-07,-79.5820535063341,43.6532568470092,11,Eringate-Centennial-West Deane
 1238-queen-st-e--retirement-home,Chartwell Avondale Retirement Residence,1238 QUEEN ST E,Retirement home,8,0,6,3,2017-02-07,2024-04-17,-79.329735808341,43.6635719397629,70,South Riverdale
 1955-steeles-ave-e--retirement-home,Chartwell Gibson Retirement Residence,1955 STEELES AVE E,Retirement home,23,1,9,1,2016-05-02,2026-10-29,-79.3730122797662,43.807741237069,49,Bayview Woods-Steeles
 2100-bloor-st-w--retirement-home,Chartwell Grenadier Retirement Residence,2100 BLOOR ST W,Retirement home,28,2,23,7,2017-01-06,2026-07-06,-79.4709961227375,43.6526035625785,88,High Park North
@@ -192,9 +192,9 @@ facility_id,facility_name,facility_address,setting_group,n_outbreaks,n_setting_r
 880-lawrence-ave-e--retirement-home,Greenview Lodge,880 LAWRENCE AVE E,Retirement home,21,1,9,2,2016-03-11,2026-04-12,-79.3487615047106,43.7363620560257,42,Banbury-Don Mills
 1-northwestern-ave--retirement-home,Harold And Grace Baker Centre,1 NORTHWESTERN AVE,Retirement home,19,0,10,2,2017-07-24,2026-12-01,-79.4699231960423,43.6978509866004,112,Beechborough-Greenbrook
 111-ave-rd--retirement-home,Hazelton Place Retirement Residence,111 AVE RD,Retirement home,41,2,15,4,2016-08-22,2026-02-09,-79.3954798446308,43.6731922341701,95,Annex
-4251-dundas-st-w--retirement-home,Kingsway,4251 DUNDAS ST W,Retirement home,21,1,16,3,2016-12-11,2026-01-30,-79.5144508226801,43.6588720532978,15,Kingsway South
+4251-dundas-st-w--retirement-home,Kingsway,4251 DUNDAS ST W,Retirement home,22,2,17,3,2016-12-11,2026-12-07,-79.5144508226801,43.6588720532978,15,Kingsway South
 718-sheppard-ave-w--retirement-home,L'chaim Retirement Home,718 SHEPPARD AVE W,Retirement home,8,0,5,3,2017-01-31,2025-01-17,-79.4453320688104,43.7543730154358,34,Bathurst Manor
-10-14-william-morgan-dr--retirement-home,Leaside Retirement Residence,10-14 WILLIAM MORGAN DR,Retirement home,35,1,29,9,2017-12-25,2025-03-24,-79.3417658388151,43.7093700120647,55,Thorncliffe Park
+10-14-william-morgan-dr--retirement-home,Leaside Retirement Residence,10-14 WILLIAM MORGAN DR,Retirement home,36,1,30,9,2017-12-25,2026-12-07,-79.3417658388151,43.7093700120647,55,Thorncliffe Park
 2881-eglinton-ave-e--retirement-home,Mccowan Retirement Residence,2881 EGLINTON AVE E,Retirement home,21,2,10,4,2017-01-09,2026-04-07,-79.2396357475764,43.738271164194,138,Eglinton East
 1020-mcnicoll-ave--retirement-home,Mcnicoll Manor/Moll Berczy Haus,1020 MCNICOLL AVE,Retirement home,9,0,7,1,2017-02-07,2024-08-28,-79.3360097735751,43.805763124703,116,Steeles
 84-davisville-ave--retirement-home,Meighen Retirement Residence,84 DAVISVILLE AVE,Retirement home,10,0,4,1,2016-03-09,2025-12-23,-79.3931960484964,43.6995181083716,174,South Eglinton-Davisville

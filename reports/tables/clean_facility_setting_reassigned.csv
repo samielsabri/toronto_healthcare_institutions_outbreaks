@@ -19,6 +19,7 @@ facility_address,institution_name,setting_raw,setting_group,facility_setting_gro
 221 MILNER AVE,Bayshore - 6th Fl,Transitional Care,Hospital,Retirement home,Sts. Peter And Paul Residence,2022-03-02
 221 MILNER AVE,Bayshore - 5th Fl,Transitional Care,Hospital,Retirement home,Sts. Peter And Paul Residence,2022-11-04
 2339 DUFFERIN ST,St. Hilda's Towers - 3rd Fl,Transitional Care,Hospital,Retirement home,St. Hilda's Towers,2022-02-26
+25 CENTENNIAL PARK RD,Centennial Park Place,LTCH,LTCH,Retirement home,Centennial Park Place,2026-12-07
 2881 EGLINTON AVE E,"McCowan Retirement Residence - 2nd, 3rd, 4th & 5th Fl",LTCH,LTCH,Retirement home,Mccowan Retirement Residence,2022-07-07
 2881 EGLINTON AVE E,McCowan Retirement Residence,LTCH,LTCH,Retirement home,Mccowan Retirement Residence,2025-02-14
 303 QUEENS DR,Weston Gardens - Transitional Care Unit,Hospital-Chronic Care,Hospital,Retirement home,Weston Gardens Retirement Residence,2023-01-03
@@ -30,6 +31,7 @@ facility_address,institution_name,setting_raw,setting_group,facility_setting_gro
 4005 EGLINTON AVE W,Chartwell Scarlett Heights Retirement Residence,LTCH,LTCH,Retirement home,Chartwell Scarlett Heights Retirement Residence,2024-01-05
 4180 DUNDAS ST W,Delmanor Prince Edward - 7th Fl,LTCH,LTCH,Retirement home,Delmanor Prince Edward,2021-04-23
 4251 DUNDAS ST W,Kingsway - 2nd Fl (Memory Unit),LTCH,LTCH,Retirement home,Kingsway,2024-01-09
+4251 DUNDAS ST W,Kingsway Retirement,LTCH,LTCH,Retirement home,Kingsway,2026-12-07
 4650 EGLINTON AVE W,Parkland on Eglinton West - 2nd Fl,LTCH,LTCH,Retirement home,Parkland On Eglinton West,2023-10-18
 500 KINGSTON RD,Atrium at Kew Beach,LTCH,LTCH,Hospital,Tehn - Atrium At Kew Beach,2021-01-03
 537 FINCH AVE W,Forestview Retirement Residence,LTCH,LTCH,Retirement home,Forestview Retirement Residence,2026-02-11
